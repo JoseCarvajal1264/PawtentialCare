@@ -1,4 +1,6 @@
-# Configuración de cluster: Deployment y ReplicaSet con Grafana
+# Informe: Configuración de cluster con Deployment y ReplicaSet
+
+**Repositorio público:** https://github.com/JoseCarvajal1264/PawtentialCare
 
 ## 1. Plataforma seleccionada
 
@@ -61,13 +63,13 @@ kubectl get deployments,pods,rs,svc -n grafana-lab -o wide
 - 3 Pods `grafana-*` disponibles.
 - 1 Service con puerto `30030`.
 
-![Objetos Kubernetes](evidencias/01-objetos-kubernetes.png)
+![Objetos Kubernetes](docs/evidencias/01-objetos-kubernetes.png)
 
 ### Evidencia B: plataforma expuesta
 
 Abrir `http://localhost:30030` e iniciar sesión con el usuario `admin`.
 
-![Grafana dashboard](evidencias/02-grafana-dashboard.png)
+![Grafana dashboard](docs/evidencias/02-grafana-dashboard.png)
 
 ### Evidencia C: prueba de autorrecuperación
 
@@ -81,7 +83,7 @@ kubectl get pods -n grafana-lab -w
 
 El ReplicaSet debe crear otro Pod y volver a dejar 3 réplicas disponibles.
 
-![Autorrecuperación](evidencias/04-autorreparacion.png)
+![Autorrecuperación](docs/evidencias/04-autorreparacion.png)
 
 ### Evidencia D: prueba de escalamiento
 
@@ -96,7 +98,7 @@ Luego regresar a tres réplicas:
 kubectl scale deployment grafana --replicas=3 -n grafana-lab
 ```
 
-![Escalamiento](evidencias/05-escalamiento.png)
+![Escalamiento](docs/evidencias/05-escalamiento.png)
 
 ## 5. Limpieza
 

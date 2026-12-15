@@ -1,13 +1,13 @@
 # Laboratorio Kubernetes: Deployment y ReplicaSet con Grafana
 
-Repositorio público: https://github.com/elcrack56/PawtentialCare
+Repositorio público: https://github.com/JoseCarvajal1264/PawtentialCare
 
 Este repositorio incluye un laboratorio práctico que despliega **Grafana** en Kubernetes mediante un **Deployment** con tres réplicas.
 
 ## Contenido
 
 - Manifiestos Kubernetes: `k8s/grafana/`
-- Instrucciones: `docs/grafana-kubernetes.md`
+- Informe: `Informe.md`
 - Evidencias: `docs/evidencias/`
 - Script de despliegue: `k8s/grafana/deploy.ps1`
 - Script de comprobación: `k8s/grafana/verify.ps1`
